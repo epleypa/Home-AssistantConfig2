@@ -1,4 +1,4 @@
-- id: '1601610747609'
+- id: "1601610747609"
   name: Calm
   entities:
     light.tv_backlight:
@@ -7,101 +7,101 @@
       brightness: 255
       color_temp: 500
       hs_color:
-      - 271.148
-      - 80.973
+        - 271.148
+        - 80.973
       rgb_color:
-      - 155
-      - 48
-      - 255
+        - 155
+        - 48
+        - 255
       xy_color:
-      - 0.251
-      - 0.105
+        - 0.251
+        - 0.105
       friendly_name: TV Backlight
       supported_features: 51
-      state: 'on'
+      state: "on"
     light.storage_light:
       min_mireds: 111
       max_mireds: 500
       brightness: 237
       color_temp: 500
       hs_color:
-      - 271.148
-      - 80
+        - 271.148
+        - 80
       rgb_color:
-      - 156
-      - 50
-      - 255
+        - 156
+        - 50
+        - 255
       xy_color:
-      - 0.252
-      - 0.106
+        - 0.252
+        - 0.106
       friendly_name: Storage Light
       supported_features: 51
-      state: 'on'
+      state: "on"
     light.living_room_lights:
       friendly_name: Living Room Lights
       supported_features: 33
-      state: 'off'
+      state: "off"
     group.kitchen_lights:
       entity_id:
-      - switch.kitchen_cabinet_lights
-      - light.kitchen_overhead_lights
-      - switch.bar_lights
+        - switch.kitchen_cabinet_lights
+        - light.kitchen_overhead_lights
+        - switch.bar_lights
       order: 17
       friendly_name: Kitchen Lights
-      state: 'off'
-- id: '1703338500798'
+      state: "off"
+- id: "1703338500798"
   name: Evening
   entities:
     light.living_room_can_lights:
       supported_color_modes:
-      - brightness
+        - brightness
       color_mode: brightness
       brightness: 255
       friendly_name: Living Room Can Lights
       supported_features: 32
-      state: 'on'
+      state: "on"
     light.tv_backlight:
       min_color_temp_kelvin: 2000
       max_color_temp_kelvin: 9009
       min_mireds: 111
       max_mireds: 500
       supported_color_modes:
-      - color_temp
-      - hs
+        - color_temp
+        - hs
       color_mode: hs
       brightness: 255
       color_temp_kelvin:
       color_temp:
       hs_color:
-      - 270
-      - 81
+        - 270
+        - 81
       rgb_color:
-      - 151
-      - 48
-      - 255
+        - 151
+        - 48
+        - 255
       xy_color:
-      - 0.246
-      - 0.102
+        - 0.246
+        - 0.102
       friendly_name: TV Backlight
       supported_features: 32
-      state: 'on'
+      state: "on"
     group.kitchen_lights:
       entity_id:
-      - switch.kitchen_cabinet_lights
-      - light.kitchen_overhead_lights
-      - switch.bar_lights
+        - switch.kitchen_cabinet_lights
+        - light.kitchen_overhead_lights
+        - switch.bar_lights
       order: 12
       friendly_name: Kitchen Lights
-      state: 'on'
+      state: "on"
     switch.christmas_tree_lights:
       assumed_state: true
       device_class: switch
       friendly_name: Christmas Tree Lights
       icon: mdi:pine-tree
-      state: 'on'
+      state: "on"
     switch.party_lights:
       friendly_name: Party Lights
-      state: 'off'
+      state: "off"
   icon: mdi:weather-sunset-down
   metadata:
     group.kitchen_lights:
@@ -110,69 +110,69 @@
       entity_only: true
     switch.party_lights:
       entity_only: true
-- id: '1704770494787'
+- id: "1704770494787"
   name: Bedtime
   entities:
     light.under_bed_lights:
       effect_list:
-      - Aurora
-      - Bubbling Cauldron
-      - Candy Cane
-      - Christmas
-      - Flicker
-      - Hanukkah
-      - Haunted Mansion
-      - Icicle
-      - Lightning
-      - Ocean
-      - Rainbow
-      - Raindrop
-      - Spring
-      - Valentines
+        - Aurora
+        - Bubbling Cauldron
+        - Candy Cane
+        - Christmas
+        - Flicker
+        - Hanukkah
+        - Haunted Mansion
+        - Icicle
+        - Lightning
+        - Ocean
+        - Rainbow
+        - Raindrop
+        - Spring
+        - Valentines
       supported_color_modes:
-      - brightness
-      - hs
+        - brightness
+        - hs
       color_mode: hs
       brightness: 51
       hs_color:
-      - 53
-      - 65
+        - 53
+        - 65
       rgb_color:
-      - 255
-      - 235
-      - 89
+        - 255
+        - 235
+        - 89
       xy_color:
-      - 0.447
-      - 0.466
+        - 0.447
+        - 0.466
       effect: Warp Core 2
       friendly_name: Under Bed Lights
       supported_features: 36
-      state: 'on'
+      state: "on"
     group.downstairs_lights:
       entity_id:
-      - group.living_room_lights
-      - group.dining_room_lights
-      - group.kitchen_lights
+        - group.living_room_lights
+        - group.dining_room_lights
+        - group.kitchen_lights
       order: 8
       assumed_state: true
       friendly_name: Downstairs Lights
-      state: 'off'
+      state: "off"
     group.hallway_lights:
       entity_id:
-      - light.hallway_stairs_light
-      - light.hallway_bathroom_light
-      - light.hallway_laundry_light
+        - light.hallway_stairs_light
+        - light.hallway_bathroom_light
+        - light.hallway_laundry_light
       order: 26
       friendly_name: Hallway Lights
-      state: 'off'
+      state: "off"
     group.bedroom_lights:
       entity_id:
-      - group.bedroom_table_lights
-      - light.bedroom_overhead_light
-      - switch.bedroom_closet_lights
+        - group.bedroom_table_lights
+        - light.bedroom_overhead_light
+        - switch.bedroom_closet_lights
       order: 30
       friendly_name: Bedroom Lights
-      state: 'on'
+      state: "on"
   metadata:
     group.downstairs_lights:
       entity_only: true
@@ -180,7 +180,7 @@
       entity_only: true
     group.bedroom_lights:
       entity_only: true
-- id: '1730843951068'
+- id: "1730843951068"
   name: US Election
   entities:
     light.living_room_light_1:
@@ -189,196 +189,196 @@
       min_mireds: 111
       max_mireds: 500
       supported_color_modes:
-      - color_temp
-      - hs
+        - color_temp
+        - hs
       color_mode: hs
       brightness: 255
       color_temp_kelvin:
       color_temp:
       hs_color:
-      - 237.6
-      - 100
+        - 237.6
+        - 100
       rgb_color:
-      - 0
-      - 10
-      - 255
+        - 0
+        - 10
+        - 255
       xy_color:
-      - 0.136
-      - 0.041
+        - 0.136
+        - 0.041
       friendly_name: Living Room Light 1
       supported_features: 32
-      state: 'on'
+      state: "on"
     light.living_room_light_2:
       min_color_temp_kelvin: 2000
       max_color_temp_kelvin: 9009
       min_mireds: 111
       max_mireds: 500
       supported_color_modes:
-      - color_temp
-      - hs
+        - color_temp
+        - hs
       color_mode: color_temp
       brightness: 255
       color_temp_kelvin: 6024
       color_temp: 166
       hs_color:
-      - 31.007
-      - 6.862
+        - 31.007
+        - 6.862
       rgb_color:
-      - 255
-      - 246
-      - 237
+        - 255
+        - 246
+        - 237
       xy_color:
-      - 0.339
-      - 0.338
+        - 0.339
+        - 0.338
       friendly_name: Living Room Light 2
       supported_features: 32
-      state: 'on'
+      state: "on"
     light.living_room_light_3:
       min_color_temp_kelvin: 2000
       max_color_temp_kelvin: 9009
       min_mireds: 111
       max_mireds: 500
       supported_color_modes:
-      - color_temp
-      - hs
+        - color_temp
+        - hs
       color_mode: hs
       brightness: 255
       color_temp_kelvin:
       color_temp:
       hs_color:
-      - 0
-      - 100
+        - 0
+        - 100
       rgb_color:
-      - 255
-      - 0
-      - 0
+        - 255
+        - 0
+        - 0
       xy_color:
-      - 0.701
-      - 0.299
+        - 0.701
+        - 0.299
       friendly_name: Living Room Light 3
       supported_features: 32
-      state: 'on'
+      state: "on"
     light.hallway_stairs_light:
       min_color_temp_kelvin: 2000
       max_color_temp_kelvin: 9009
       min_mireds: 111
       max_mireds: 500
       supported_color_modes:
-      - color_temp
-      - hs
+        - color_temp
+        - hs
       color_mode: hs
       brightness: 255
       color_temp_kelvin:
       color_temp:
       hs_color:
-      - 0
-      - 100
+        - 0
+        - 100
       rgb_color:
-      - 255
-      - 0
-      - 0
+        - 255
+        - 0
+        - 0
       xy_color:
-      - 0.701
-      - 0.299
+        - 0.701
+        - 0.299
       friendly_name: Hallway Stairs Light
       supported_features: 32
-      state: 'on'
+      state: "on"
     light.hallway_bathroom_light:
       min_color_temp_kelvin: 2000
       max_color_temp_kelvin: 9009
       min_mireds: 111
       max_mireds: 500
       supported_color_modes:
-      - color_temp
-      - hs
+        - color_temp
+        - hs
       color_mode: color_temp
       brightness: 255
       color_temp_kelvin: 6097
       color_temp: 164
       hs_color:
-      - 31.908
-      - 6.078
+        - 31.908
+        - 6.078
       rgb_color:
-      - 255
-      - 247
-      - 239
+        - 255
+        - 247
+        - 239
       xy_color:
-      - 0.337
-      - 0.337
+        - 0.337
+        - 0.337
       friendly_name: Hallway Bathroom Light
       supported_features: 32
-      state: 'on'
+      state: "on"
     light.hallway_laundry_light:
       min_color_temp_kelvin: 2000
       max_color_temp_kelvin: 9009
       min_mireds: 111
       max_mireds: 500
       supported_color_modes:
-      - color_temp
-      - hs
+        - color_temp
+        - hs
       color_mode: hs
       brightness: 255
       color_temp_kelvin:
       color_temp:
       hs_color:
-      - 237.6
-      - 100
+        - 237.6
+        - 100
       rgb_color:
-      - 0
-      - 10
-      - 255
+        - 0
+        - 10
+        - 255
       xy_color:
-      - 0.136
-      - 0.041
+        - 0.136
+        - 0.041
       friendly_name: Hallway Laundry Light
       supported_features: 32
-      state: 'on'
+      state: "on"
     switch.party_lights:
       friendly_name: Party Lights
-      state: 'on'
+      state: "on"
     switch.circadian_lighting_circadian_brightness:
       hs_color:
-      - 28.681
-      - 71.373
+        - 28.681
+        - 71.373
       brightness: 99.95696169517741
       colortemp: 2500
       icon: mdi:theme-light-dark
       friendly_name: Circadian Brightness
-      state: 'off'
+      state: "off"
     switch.circadian_lighting_circadian_lighting:
       hs_color:
-      - 28.681
-      - 71.373
+        - 28.681
+        - 71.373
       brightness: 99.95696169517741
       colortemp: 2500
       icon: mdi:theme-light-dark
       friendly_name: Circadian Lighting
-      state: 'off'
+      state: "off"
     light.storage_light:
       min_color_temp_kelvin: 2000
       max_color_temp_kelvin: 9009
       min_mireds: 111
       max_mireds: 500
       supported_color_modes:
-      - color_temp
-      - hs
+        - color_temp
+        - hs
       color_mode: hs
       brightness: 255
       color_temp_kelvin:
       color_temp:
       hs_color:
-      - 237.6
-      - 100
+        - 237.6
+        - 100
       rgb_color:
-      - 0
-      - 10
-      - 255
+        - 0
+        - 10
+        - 255
       xy_color:
-      - 0.136
-      - 0.041
+        - 0.136
+        - 0.041
       friendly_name: Storage Light
       supported_features: 32
-      state: 'on'
+      state: "on"
   metadata:
     light.living_room_light_1:
       entity_only: true
@@ -401,7 +401,7 @@
     light.storage_light:
       entity_only: true
   icon: mdi:vote
-- id: '1734992868166'
+- id: "1734992868166"
   name: Christmas
   entities:
     light.office_left_strip:
@@ -410,10 +410,10 @@
       min_mireds: 111
       max_mireds: 500
       supported_color_modes:
-      - brightness
-      - color_temp
-      - onoff
-      - rgb
+        - brightness
+        - color_temp
+        - onoff
+        - rgb
       color_mode: color_temp
       brightness: 196
       color_temp_kelvin: 0
@@ -424,7 +424,7 @@
       icon: mdi:led-strip-variant
       friendly_name: Office Left Strip
       supported_features: 0
-      state: 'on'
+      state: "on"
     switch.office_left_strip_gradient_toggle:
       friendly_name: Office Left Strip Gradient Toggle
       state: unknown
@@ -434,52 +434,52 @@
       min_mireds: 111
       max_mireds: 400
       effect_list:
-      - 'Off'
-      - Aurora
-      - Bubbling Cauldron
-      - Candy Cane
-      - Christmas
-      - Flicker
-      - Hanukkah
-      - Haunted Mansion
-      - Icicle
-      - Lightning
-      - Ocean
-      - Rainbow
-      - Raindrop
-      - Spring
-      - Valentines
+        - "Off"
+        - Aurora
+        - Bubbling Cauldron
+        - Candy Cane
+        - Christmas
+        - Flicker
+        - Hanukkah
+        - Haunted Mansion
+        - Icicle
+        - Lightning
+        - Ocean
+        - Rainbow
+        - Raindrop
+        - Spring
+        - Valentines
       supported_color_modes:
-      - color_temp
-      - hs
-      effect: 'off'
+        - color_temp
+        - hs
+      effect: "off"
       color_mode: hs
       brightness: 207
       color_temp_kelvin:
       color_temp:
       hs_color:
-      - 120
-      - 100
+        - 120
+        - 100
       rgb_color:
-      - 0
-      - 255
-      - 0
+        - 0
+        - 255
+        - 0
       xy_color:
-      - 0.172
-      - 0.747
+        - 0.172
+        - 0.747
       friendly_name: Office Right Strip
       supported_features: 36
-      state: 'on'
+      state: "on"
     light.office_gaming_strip:
       min_color_temp_kelvin: 2000
       max_color_temp_kelvin: 9000
       min_mireds: 111
       max_mireds: 500
       supported_color_modes:
-      - brightness
-      - color_temp
-      - onoff
-      - rgb
+        - brightness
+        - color_temp
+        - onoff
+        - rgb
       color_mode: color_temp
       brightness: 255
       color_temp_kelvin: 0
@@ -490,7 +490,7 @@
       icon: mdi:television-ambient-light
       friendly_name: Office Gaming Strip
       supported_features: 0
-      state: 'on'
+      state: "on"
     switch.office_gaming_strip_gradient_toggle:
       friendly_name: Office Gaming Strip Gradient Toggle
       state: unknown
@@ -500,307 +500,307 @@
       min_mireds: 111
       max_mireds: 500
       supported_color_modes:
-      - color_temp
-      - hs
+        - color_temp
+        - hs
       color_mode: hs
       brightness: 255
       color_temp_kelvin:
       color_temp:
       hs_color:
-      - 0
-      - 100
+        - 0
+        - 100
       rgb_color:
-      - 255
-      - 0
-      - 0
+        - 255
+        - 0
+        - 0
       xy_color:
-      - 0.701
-      - 0.299
+        - 0.701
+        - 0.299
       friendly_name: Office Light
       supported_features: 32
-      state: 'on'
+      state: "on"
     light.under_bed_lights:
       effect_list:
-      - 'Off'
-      - Aurora
-      - Bubbling Cauldron
-      - Candy Cane
-      - Christmas
-      - Flicker
-      - Hanukkah
-      - Haunted Mansion
-      - Icicle
-      - Lightning
-      - Ocean
-      - Rainbow
-      - Raindrop
-      - Spring
-      - Valentines
+        - "Off"
+        - Aurora
+        - Bubbling Cauldron
+        - Candy Cane
+        - Christmas
+        - Flicker
+        - Hanukkah
+        - Haunted Mansion
+        - Icicle
+        - Lightning
+        - Ocean
+        - Rainbow
+        - Raindrop
+        - Spring
+        - Valentines
       supported_color_modes:
-      - hs
-      effect: 'off'
+        - hs
+      effect: "off"
       color_mode: hs
       brightness: 255
       hs_color:
-      - 0
-      - 100
+        - 0
+        - 100
       rgb_color:
-      - 255
-      - 0
-      - 0
+        - 255
+        - 0
+        - 0
       xy_color:
-      - 0.701
-      - 0.299
+        - 0.701
+        - 0.299
       icon: mdi:led-strip-variant
       friendly_name: Under Bed Lights
       supported_features: 36
-      state: 'on'
+      state: "on"
     light.hallway_laundry_light:
       min_color_temp_kelvin: 2000
       max_color_temp_kelvin: 9009
       min_mireds: 111
       max_mireds: 500
       supported_color_modes:
-      - color_temp
-      - hs
+        - color_temp
+        - hs
       color_mode: hs
       brightness: 255
       color_temp_kelvin:
       color_temp:
       hs_color:
-      - 0
-      - 100
+        - 0
+        - 100
       rgb_color:
-      - 255
-      - 0
-      - 0
+        - 255
+        - 0
+        - 0
       xy_color:
-      - 0.701
-      - 0.299
+        - 0.701
+        - 0.299
       friendly_name: Hallway Laundry Light
       supported_features: 32
-      state: 'on'
+      state: "on"
     light.hallway_stairs_light:
       min_color_temp_kelvin: 2000
       max_color_temp_kelvin: 9009
       min_mireds: 111
       max_mireds: 500
       supported_color_modes:
-      - color_temp
-      - hs
+        - color_temp
+        - hs
       color_mode: hs
       brightness: 255
       color_temp_kelvin:
       color_temp:
       hs_color:
-      - 118.8
-      - 100
+        - 118.8
+        - 100
       rgb_color:
-      - 5
-      - 255
-      - 0
+        - 5
+        - 255
+        - 0
       xy_color:
-      - 0.173
-      - 0.746
+        - 0.173
+        - 0.746
       friendly_name: Hallway Stairs Light
       supported_features: 32
-      state: 'on'
+      state: "on"
     light.storage_light:
       min_color_temp_kelvin: 2000
       max_color_temp_kelvin: 9009
       min_mireds: 111
       max_mireds: 500
       supported_color_modes:
-      - color_temp
-      - hs
+        - color_temp
+        - hs
       color_mode: hs
       brightness: 255
       color_temp_kelvin:
       color_temp:
       hs_color:
-      - 180
-      - 100
+        - 180
+        - 100
       rgb_color:
-      - 0
-      - 255
-      - 255
+        - 0
+        - 255
+        - 255
       xy_color:
-      - 0.151
-      - 0.343
+        - 0.151
+        - 0.343
       friendly_name: Storage Light
       supported_features: 32
-      state: 'on'
+      state: "on"
     light.tv_backlight:
       min_color_temp_kelvin: 2000
       max_color_temp_kelvin: 9009
       min_mireds: 111
       max_mireds: 500
       supported_color_modes:
-      - color_temp
-      - hs
+        - color_temp
+        - hs
       color_mode: hs
       brightness: 255
       color_temp_kelvin:
       color_temp:
       hs_color:
-      - 118.8
-      - 100
+        - 118.8
+        - 100
       rgb_color:
-      - 5
-      - 255
-      - 0
+        - 5
+        - 255
+        - 0
       xy_color:
-      - 0.173
-      - 0.746
+        - 0.173
+        - 0.746
       friendly_name: TV Backlight
       supported_features: 32
-      state: 'on'
+      state: "on"
     switch.christmas_tree_lights:
       assumed_state: true
       device_class: switch
       friendly_name: Christmas Tree Lights
       icon: mdi:pine-tree
-      state: 'on'
+      state: "on"
     switch.circadian_lighting_circadian_lighting:
       hs_color:
-      - 28.681
-      - 71.373
+        - 28.681
+        - 71.373
       brightness: 77.14179330216344
       colortemp: 2500
       icon: mdi:theme-light-dark
       friendly_name: Circadian Lighting
-      state: 'off'
+      state: "off"
     light.living_room_light_1:
       min_color_temp_kelvin: 2000
       max_color_temp_kelvin: 9009
       min_mireds: 111
       max_mireds: 500
       supported_color_modes:
-      - color_temp
-      - hs
+        - color_temp
+        - hs
       color_mode: hs
       brightness: 207
       color_temp_kelvin:
       color_temp:
       hs_color:
-      - 118.8
-      - 100
+        - 118.8
+        - 100
       rgb_color:
-      - 5
-      - 255
-      - 0
+        - 5
+        - 255
+        - 0
       xy_color:
-      - 0.173
-      - 0.746
+        - 0.173
+        - 0.746
       friendly_name: Living Room Light 1
       supported_features: 32
-      state: 'on'
+      state: "on"
     light.living_room_light_2:
       min_color_temp_kelvin: 2000
       max_color_temp_kelvin: 9009
       min_mireds: 111
       max_mireds: 500
       supported_color_modes:
-      - color_temp
-      - hs
+        - color_temp
+        - hs
       color_mode: hs
       brightness: 207
       color_temp_kelvin:
       color_temp:
       hs_color:
-      - 176.4
-      - 96
+        - 176.4
+        - 96
       rgb_color:
-      - 10
-      - 255
-      - 240
+        - 10
+        - 255
+        - 240
       xy_color:
-      - 0.153
-      - 0.366
+        - 0.153
+        - 0.366
       friendly_name: Living Room Light 2
       supported_features: 32
-      state: 'on'
+      state: "on"
     light.living_room_light_3:
       min_color_temp_kelvin: 2000
       max_color_temp_kelvin: 9009
       min_mireds: 111
       max_mireds: 500
       supported_color_modes:
-      - color_temp
-      - hs
+        - color_temp
+        - hs
       color_mode: hs
       brightness: 207
       color_temp_kelvin:
       color_temp:
       hs_color:
-      - 0
-      - 100
+        - 0
+        - 100
       rgb_color:
-      - 255
-      - 0
-      - 0
+        - 255
+        - 0
+        - 0
       xy_color:
-      - 0.701
-      - 0.299
+        - 0.701
+        - 0.299
       friendly_name: Living Room Light 3
       supported_features: 32
-      state: 'on'
+      state: "on"
     light.living_room_can_lights:
       supported_color_modes:
-      - brightness
+        - brightness
       color_mode:
       brightness:
       icon: mdi:light-recessed
       friendly_name: Living Room Can Lights
       supported_features: 32
-      state: 'off'
+      state: "off"
     switch.dining_room_light:
       friendly_name: Dining Room Light
-      state: 'off'
+      state: "off"
     switch.bar_lights:
       friendly_name: Bar Lights
-      state: 'on'
+      state: "on"
     light.office_can_lights:
       supported_color_modes:
-      - brightness
+        - brightness
       color_mode:
       brightness:
       icon: mdi:light-recessed
       friendly_name: Office Can Lights
       supported_features: 32
-      state: 'off'
+      state: "off"
     light.office_lamp:
       min_color_temp_kelvin: 2000
       max_color_temp_kelvin: 9009
       min_mireds: 111
       max_mireds: 500
       supported_color_modes:
-      - color_temp
-      - hs
+        - color_temp
+        - hs
       color_mode: hs
       brightness: 255
       color_temp_kelvin:
       color_temp:
       hs_color:
-      - 0
-      - 100
+        - 0
+        - 100
       rgb_color:
-      - 255
-      - 0
-      - 0
+        - 255
+        - 0
+        - 0
       xy_color:
-      - 0.701
-      - 0.299
+        - 0.701
+        - 0.299
       friendly_name: Office Lamp
       supported_features: 32
-      state: 'on'
+      state: "on"
   metadata:
     switch.christmas_tree_lights:
       entity_only: true
     switch.circadian_lighting_circadian_lighting:
       entity_only: true
   icon: mdi:pine-tree
-- id: '1748910666112'
+- id: "1748910666112"
   name: Pride
   entities:
     light.living_room_light_1:
@@ -809,209 +809,209 @@
       min_mireds: 111
       max_mireds: 500
       supported_color_modes:
-      - color_temp
-      - hs
+        - color_temp
+        - hs
       color_mode: hs
       brightness: 224
       color_temp_kelvin:
       color_temp:
       hs_color:
-      - 298.8
-      - 100
+        - 298.8
+        - 100
       rgb_color:
-      - 250
-      - 0
-      - 255
+        - 250
+        - 0
+        - 255
       xy_color:
-      - 0.379
-      - 0.152
+        - 0.379
+        - 0.152
       friendly_name: Living Room Light 1
       supported_features: 32
-      state: 'on'
+      state: "on"
     light.living_room_light_2:
       min_color_temp_kelvin: 2000
       max_color_temp_kelvin: 9000
       min_mireds: 111
       max_mireds: 500
       supported_color_modes:
-      - color_temp
-      - hs
+        - color_temp
+        - hs
       color_mode: hs
       brightness: 224
       color_temp_kelvin:
       color_temp:
       hs_color:
-      - 28.8
-      - 100
+        - 28.8
+        - 100
       rgb_color:
-      - 255
-      - 122
-      - 0
+        - 255
+        - 122
+        - 0
       xy_color:
-      - 0.619
-      - 0.369
+        - 0.619
+        - 0.369
       friendly_name: Living Room Light 2
       supported_features: 32
-      state: 'on'
+      state: "on"
     light.living_room_light_3:
       min_color_temp_kelvin: 2000
       max_color_temp_kelvin: 9000
       min_mireds: 111
       max_mireds: 500
       supported_color_modes:
-      - color_temp
-      - hs
+        - color_temp
+        - hs
       color_mode: hs
       brightness: 224
       color_temp_kelvin:
       color_temp:
       hs_color:
-      - 190.8
-      - 24
+        - 190.8
+        - 24
       rgb_color:
-      - 194
-      - 244
-      - 255
+        - 194
+        - 244
+        - 255
       xy_color:
-      - 0.262
-      - 0.32
+        - 0.262
+        - 0.32
       friendly_name: Living Room Light 3
       supported_features: 32
-      state: 'on'
+      state: "on"
     light.hallway_stairs_light:
       min_color_temp_kelvin: 2000
       max_color_temp_kelvin: 9000
       min_mireds: 111
       max_mireds: 500
       supported_color_modes:
-      - color_temp
-      - hs
+        - color_temp
+        - hs
       color_mode: hs
       brightness: 255
       color_temp_kelvin:
       color_temp:
       hs_color:
-      - 241.2
-      - 92
+        - 241.2
+        - 92
       rgb_color:
-      - 25
-      - 20
-      - 255
+        - 25
+        - 20
+        - 255
       xy_color:
-      - 0.14
-      - 0.046
+        - 0.14
+        - 0.046
       friendly_name: Hallway Stairs Light
       supported_features: 32
-      state: 'on'
+      state: "on"
     light.hallway_bathroom_light:
       min_color_temp_kelvin: 2000
       max_color_temp_kelvin: 9000
       min_mireds: 111
       max_mireds: 500
       supported_color_modes:
-      - color_temp
-      - hs
+        - color_temp
+        - hs
       color_mode: hs
       brightness: 255
       color_temp_kelvin:
       color_temp:
       hs_color:
-      - 280.8
-      - 94
+        - 280.8
+        - 94
       rgb_color:
-      - 178
-      - 15
-      - 255
+        - 178
+        - 15
+        - 255
       xy_color:
-      - 0.283
-      - 0.109
+        - 0.283
+        - 0.109
       friendly_name: Hallway Bathroom Light
       supported_features: 32
-      state: 'on'
+      state: "on"
     light.hallway_laundry_light:
       min_color_temp_kelvin: 2000
       max_color_temp_kelvin: 9000
       min_mireds: 111
       max_mireds: 500
       supported_color_modes:
-      - color_temp
-      - hs
+        - color_temp
+        - hs
       color_mode: hs
       brightness: 255
       color_temp_kelvin:
       color_temp:
       hs_color:
-      - 0
-      - 100
+        - 0
+        - 100
       rgb_color:
-      - 255
-      - 0
-      - 0
+        - 255
+        - 0
+        - 0
       xy_color:
-      - 0.701
-      - 0.299
+        - 0.701
+        - 0.299
       friendly_name: Hallway Laundry Light
       supported_features: 32
-      state: 'on'
+      state: "on"
     light.tv_backlight:
       min_color_temp_kelvin: 2000
       max_color_temp_kelvin: 9000
       min_mireds: 111
       max_mireds: 500
       supported_color_modes:
-      - color_temp
-      - hs
+        - color_temp
+        - hs
       color_mode: hs
       brightness: 230
       color_temp_kelvin:
       color_temp:
       hs_color:
-      - 356.4
-      - 96
+        - 356.4
+        - 96
       rgb_color:
-      - 255
-      - 10
-      - 25
+        - 255
+        - 10
+        - 25
       xy_color:
-      - 0.692
-      - 0.297
+        - 0.692
+        - 0.297
       friendly_name: TV Backlight
       supported_features: 32
-      state: 'on'
+      state: "on"
     light.storage_light:
       min_color_temp_kelvin: 2000
       max_color_temp_kelvin: 9000
       min_mireds: 111
       max_mireds: 500
       supported_color_modes:
-      - color_temp
-      - hs
+        - color_temp
+        - hs
       color_mode: hs
       brightness: 255
       color_temp_kelvin:
       color_temp:
       hs_color:
-      - 288
-      - 27
+        - 288
+        - 27
       rgb_color:
-      - 241
-      - 186
-      - 255
+        - 241
+        - 186
+        - 255
       xy_color:
-      - 0.333
-      - 0.253
+        - 0.333
+        - 0.253
       friendly_name: Storage Light
       supported_features: 32
-      state: 'on'
+      state: "on"
     switch.circadian_lighting_circadian_lighting:
       hs_color:
-      - 28.681
-      - 71.373
+        - 28.681
+        - 71.373
       brightness: 88.86860647037892
       colortemp: 2500
       icon: mdi:theme-light-dark
       friendly_name: Circadian Lighting
-      state: 'off'
+      state: "off"
   icon: mdi:looks
   metadata:
     light.living_room_light_1:
