@@ -67,7 +67,6 @@ jobs:
           REPOSITORY_CHECKOV_DISABLE_ERRORS: true
           # REPOSITORY_TRUFFLEHOG_ARGUMENTS: --exclude-paths=\.git/config
           ACTION_ZIZMOR_UNSECURED_ENV_VARIABLES: GITHUB_TOKEN
-          ACTION_ZIZMOR_ARGUMENTS: --fix=all
           ACTION_ZIZMOR_DISABLE_ERRORS: false
           
 
