@@ -8,7 +8,9 @@
         "device_trackers": [
           "device_tracker.sm_x820",
           "device_tracker.galaxy_watch6_z4vf",
-          "device_tracker.sm_s931u"
+          "device_tracker.sm_s931u",
+          "device_tracker.sm_s931u_2",
+          "device_tracker.peter_pixel_11_pro"
         ],
         "id": "6c48bdcdd7c4483a98b763567743b7a5",
         "name": "Peter",

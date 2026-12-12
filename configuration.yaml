@@ -41,6 +41,7 @@ device_tracker: !include device_trackers.yaml
 
 recorder:
   commit_interval: 10
+  purge_keep_days: 21
   # exclude:
   #   domains:
   #   entities:
@@ -102,6 +103,7 @@ ifttt:
 google_assistant: !include google_assistant.yaml
 
 circadian_lighting:
+  sunset_offset: "-01:00:00"
 
 amcrest:
   - host: !secret amcrest_host_diningroom

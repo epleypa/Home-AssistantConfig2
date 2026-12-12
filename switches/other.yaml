@@ -22,6 +22,7 @@
     - light.office_right_strip
 #    - light.bedroom_overhead_light
     - group.living_room_center_light
+    - light.living_room_can_lights
 
 # - platform: circadian_lighting
 #   name: Circadian Sleep

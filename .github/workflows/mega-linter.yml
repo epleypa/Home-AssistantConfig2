@@ -30,9 +30,17 @@ jobs:
       issues: write
       pull-requests: write
     steps:
+      # Authenticating with GitHub App generated tokens
+      - uses: tibdex/github-app-token@v2
+        name: Get epleypa-bot Token
+        id: generate-token
+        with:
+          app_id: ${{ secrets.APP_ID }}
+          private_key: ${{ secrets.APP_PRIVATE_KEY }}
+
       # Git Checkout
       - name: Checkout Code
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           token: ${{ secrets.PAT || secrets.GITHUB_TOKEN }}
           fetch-depth: 0 # If you use VALIDATE_ALL_CODEBASE = true, you can remove this line to improve performances
@@ -68,14 +76,6 @@ jobs:
           path: |
             megalinter-reports
             mega-linter.log
-
-      # Authenticating with GitHub App generated tokens
-      - uses: tibdex/github-app-token@v2
-        name: Get epleypa-bot Token
-        id: generate-token
-        with:
-          app_id: ${{ secrets.APP_ID }}
-          private_key: ${{ secrets.APP_PRIVATE_KEY }}
 
       # Create pull request if applicable (for now works only on PR from same repository, not from forks)
       - name: Create Pull Request with applied fixes

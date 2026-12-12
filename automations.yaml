@@ -927,8 +927,9 @@
   conditions: []
   actions:
   - data:
-      entity_id: camera.front_door
       filename: /config/www/doorbell.jpg
+    target:
+      entity_id: camera.g4_doorbell_pro_high_resolution_channel
     action: camera.snapshot
   - delay: 00:00:01
   - data_template:
@@ -947,9 +948,24 @@
   - metadata: {}
     data:
       filename: /config/www/doorbell.mp4
+      lookback: 3
     target:
-      entity_id: camera.front_door
+      entity_id: camera.g4_doorbell_pro_high_resolution_channel
     action: camera.record
+  - data_template:
+      target: '812545796339400708'
+      message: Someone is at the door!
+      data:
+        images:
+        - /api/unifiprotect/video/{{ config_entry_id(trigger.entity_id) }}/{{ trigger.to_state.attributes.event_id
+          }}
+        embed:
+          description: Doorbell Camera
+          author:
+            name: Unifi (via Home Assistant)
+            icon_url: https://brands.home-assistant.io/unifi/icon.png
+          fields: []
+    action: notify.discord
   - data_template:
       target: '812545796339400708'
       message: Doorbell Camera
@@ -1458,7 +1474,7 @@
     action: notify.discord
   mode: single
 - id: '1766882179170'
-  alias: 'Motion: Front Door'
+  alias: 'Motion: Hallway'
   description: ''
   triggers:
   - type: motion
@@ -1476,7 +1492,7 @@
   conditions:
   - condition: time
     after: 09:30:00
-    before: '23:00:00'
+    before: '22:00:00'
   actions:
   - action: homeassistant.turn_on
     metadata: {}
@@ -1493,4 +1509,47 @@
     data: {}
     target:
       entity_id: group.hallway_lights
+  mode: restart
+- id: '1790273668086'
+  alias: Plex DVR Schedule
+  triggers:
+  - at: 08:00:00
+    trigger: time
+  actions:
+  - data:
+      title: "\U0001F4FA Plex DVR Schedule for Today"
+      message: "{% set subs = state_attr('sensor.plex_scheduled_recordings_today',
+        'Subscription') %} {% if subs is defined and subs %}\n  Upcoming scheduled
+        shows:\n  {% for sub in subs %}\n    - {{ sub.title }}\n  {% endfor %}\n{%
+        else %}\n  No DVR recordings scheduled for today.\n{% endif %}\n"
+    action: notify.notify
+- id: '1795401579007'
+  alias: 'Motion: Closet'
+  description: ''
+  triggers:
+  - type: motion
+    device_id: e45bc7d7dd1d774a930e329a32596fba
+    entity_id: 25a5429176b8a0bdc9a040ac7fca34c9
+    domain: binary_sensor
+    trigger: device
+  conditions:
+  - condition: time
+    after: 09:30:00
+    before: '22:00:00'
+  actions:
+  - action: homeassistant.turn_on
+    metadata: {}
+    data: {}
+    target:
+      entity_id: switch.bedroom_closet_lights
+  - delay:
+      hours: 0
+      minutes: 15
+      seconds: 0
+      milliseconds: 0
+  - action: homeassistant.turn_off
+    metadata: {}
+    data: {}
+    target:
+      entity_id: switch.bedroom_closet_lights
   mode: restart
